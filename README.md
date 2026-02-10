@@ -1,2 +1,2 @@
-# ProyectoDeportesConcepci-n
+# ProyectoDeportesConcepción
 Proyecto Full Stack Deportes Concepción
